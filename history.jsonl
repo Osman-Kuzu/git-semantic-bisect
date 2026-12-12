@@ -1,0 +1,4 @@
+{"commit":"a1","passed":true}
+{"commit":"b2","passed":true}
+{"commit":"c3","passed":false}
+{"commit":"d4","passed":false}
