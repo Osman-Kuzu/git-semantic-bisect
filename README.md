@@ -10,7 +10,9 @@ python bisect.py history.jsonl
 first failing commit: c3
 ```
 
-The command exits with status 1. It bisects a saved monotonic pass/fail history. It does not run Git commands or tests.
+## How it works
+
+The command reads an ordered JSONL history whose entries contain a commit name and a pass or fail result. It uses binary search to find the first failing entry, prints that commit, and returns status 1 when a failure exists. The history must stay monotonic: passing entries come before failing entries.
 
 ## Test
 
@@ -20,4 +22,4 @@ python test_bisect.py
 
 The tool uses only the Python standard library and local files.
 
-What is not built yet is listed in [ROADMAP.md](ROADMAP.md).
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
